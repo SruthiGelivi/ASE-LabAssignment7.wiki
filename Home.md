@@ -64,3 +64,9 @@ Enter the text in the field provided and click on Classify button to get the moo
 
 
 ![](https://github.com/SruthiGelivi/ASE-LabAssignment7/blob/master/Documentation/Ionic-Android.png)
+
+
+Test Case Execution:
+
+
+![](https://github.com/SruthiGelivi/ASE-LabAssignment7/blob/master/Documentation/TestCase.png)
