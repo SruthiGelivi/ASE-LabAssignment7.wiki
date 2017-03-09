@@ -4,6 +4,24 @@ ASE-LabAssignment7:
 
 In this Lab Assignment, I have to designed the login page, register page and home page using Ionic Framework. I have created the home page which uses the UClassify API for mood analysis on the text entered and pearson dictionary API which gives the definition and an example sentence for the text entered.
 
+Login Page Wire Frame:
+
+
+![](https://github.com/SruthiGelivi/ASE-LabAssignment7/blob/master/Documentation/Login%20Wireframe.png)
+
+
+Register Page Wire Frame:
+
+
+![](https://github.com/SruthiGelivi/ASE-LabAssignment7/blob/master/Documentation/Register%20Wireframe.png)
+
+
+Home Page Wire Frame:
+
+
+![](https://github.com/SruthiGelivi/ASE-LabAssignment7/blob/master/Documentation/Home%20Screen%20Wireframe.png)
+
+
 Login Screen:
 
 
